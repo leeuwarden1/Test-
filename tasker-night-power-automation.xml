@@ -3,7 +3,7 @@
 	<Profile sr="prof0" ve="2">
 		<cdate>1746403200000</cdate>
 		<edate>1746403200000</edate>
-		<flags>10</flags>
+		<flags>0</flags>
 		<id>1</id>
 		<mid0>1</mid0>
 		<nme>Nacht Stroom - WiFi BT Uit</nme>
@@ -17,6 +17,9 @@
 			<fm>0</fm>
 			<th>2</th>
 			<tm>0</tm>
+			<rep>0</rep>
+			<repval>0</repval>
+			<wdays>0</wdays>
 		</Time>
 	</Profile>
 	<Task sr="task0">

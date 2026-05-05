@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TaskerData sr="" dvi="1" tv="6.3.13">
+	<Profile sr="prof0" ve="2">
+		<cdate>1746403200000</cdate>
+		<edate>1746403200000</edate>
+		<flags>0</flags>
+		<id>1</id>
+		<mid0>1</mid0>
+		<nme>Nacht Stroom - WiFi BT Uit</nme>
+		<State sr="con0" ve="3">
+			<code>7</code>
+			<nme>Power</nme>
+			<Int sr="arg0" val="1"/>
+		</State>
+		<Time sr="con1">
+			<fh>2</fh>
+			<fm>0</fm>
+			<th>2</th>
+			<tm>0</tm>
+			<rep>0</rep>
+			<repval>0</repval>
+			<wdays>0</wdays>
+		</Time>
+	</Profile>
+	<Task sr="task0">
+		<cdate>1746403200000</cdate>
+		<edate>1746403200000</edate>
+		<id>1</id>
+		<nme>WiFi en Bluetooth Uit</nme>
+		<pri>100</pri>
+		<Action sr="act0" ve="7">
+			<code>85</code>
+			<label>WiFi Uitschakelen</label>
+			<Int sr="arg0" val="0"/>
+		</Action>
+		<Action sr="act1" ve="7">
+			<code>86</code>
+			<label>Bluetooth Uitschakelen</label>
+			<Int sr="arg0" val="0"/>
+		</Action>
+	</Task>
+	<Project sr="proj0" ve="2">
+		<name>Nacht Stroom Automatie</name>
+		<ProfileIDs sr="pids">1</ProfileIDs>
+		<TaskIDs sr="tids">1</TaskIDs>
+	</Project>
+</TaskerData>
